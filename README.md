@@ -51,7 +51,7 @@ Run everything from the repo root. Day 3 as the example.
 5. **Get your input**: while logged in, open `https://adventofcode.com/2026/day/3/input`
    and save it as `inputs/day03.txt`.
 
-6. **Run on the real input**, then submit the answer on the site:
+6. **Run on the real input**, .then submit the answer on the site:
 
    ```sh
    scala-cli run . -- 3
