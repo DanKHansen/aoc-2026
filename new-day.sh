@@ -22,8 +22,8 @@ package aoc.days
 
 class Day${dd}Test extends munit.FunSuite:
   val example = """
-    |
-    |""".stripMargin.trim
+
+    """.stripIndent.trim
 
   test("part 1 example".ignore):
     assertEquals(Day$dd.part1(example), 0L)
