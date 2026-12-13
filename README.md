@@ -14,8 +14,8 @@ Requires Scala CLI; versions are pinned in `project.scala`.
 
 ## One-time setup
 
-1. Open the repo folder in VSCodium.
-2. Install the **Metals** extension (`scalameta.metals`) and accept when it asks to import the build.
+1. Open the repo folder in an editor with Metals support.
+2. Install/enable Metals if needed, and accept when it asks to import the build.
    The BSP files come from `scala-cli setup-ide .`; run that again if Metals can't find the build.
 
 ## Daily routine
