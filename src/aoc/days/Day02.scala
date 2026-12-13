@@ -18,4 +18,11 @@ object Day02 extends Day:
       }
       .total
 
-  def part2(input: String): Long = 0L
+  def part2(input: String): Long =
+    val counts =
+      input.trim.groupMapReduce(identity)(_ => 1)(_ + _)
+    val optimalOrder =
+      waypoints.zipWithIndex.sortBy((_, i) => -distance(0, i)).map(_._1)
+    val rearranged =
+      optimalOrder.map(c => c.toString * counts.getOrElse(c, 0)).mkString
+    part1(rearranged)
